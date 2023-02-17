@@ -5,7 +5,7 @@
     <p>
       <ins><b>Ejercicio 2 </b></ins>: La siguiente clase está mal encapsulada. Prográmala de forma que esté bien encapsulada, poniendo todas las protecciones a las propiedades que creas necesarias. Si quieres, puedes añadir a la clase métodos privados que te ayuden a realizar el trabajo.
     </p>
-    <img src="[img.jpg](https://github.com/perblac/prog_1daw_t5/blob/main/E2t5/img.jpg)">
+    <img src="https://github.com/perblac/prog_1daw_t5/blob/main/E2t5/img.jpg">
     <ul>
         <li>
             La clase representa las compras que vamos haciendo, de forma que podemos comprar lo que queramos pero sin pasarnos de un presupuesto.
