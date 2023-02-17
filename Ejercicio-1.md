@@ -5,7 +5,7 @@
     <p>
       <ins><b>Ejercicio 1 </b></ins>: La siguiente clase está mal encapsulada. Prográmala de forma que esté bien encapsulada, poniendo todas las protecciones a las propiedades que creas necesarias. Si quieres, puedes añadir a la clase métodos privados que te ayuden a realizar el trabajo.
     </p>
-    <img src="https://github.com/perblac/prog_1daw_t5/blob/main/E1t4/img.jpg" style="width:100%;height:auto;">
+    <img src="https://github.com/perblac/prog_1daw_t5/blob/main/E1t5/img.jpg">
     <ul>
         <li>
             La clase representa un sorteo en el que participan la cantidad de personas indicada en la propiedad “totalParticipantes”.
