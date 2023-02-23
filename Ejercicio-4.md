@@ -23,10 +23,10 @@
 <footer>
     <hr>
     <p align="right">
-        <a href="https://github.com/perblac/prog_1daw_t5/wiki/Ejercicio-2">Ejercicio 3</a>
+        <a href="https://github.com/perblac/prog_1daw_t5/wiki/Ejercicio-5">Ejercicio 5</a>
     </p>
     <p align="left">
-        <a href="https://github.com/perblac/prog_1daw_t5/wiki/Ejercicio-4">Ejercicio 5</a>
+        <a href="https://github.com/perblac/prog_1daw_t5/wiki/Ejercicio-3">Ejercicio 3</a>
     </p>
 </footer>
 
