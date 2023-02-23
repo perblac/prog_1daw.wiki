@@ -5,7 +5,7 @@
     <p>
       <ins><b>Ejercicio 6 </b></ins>: Siguiendo con el mismo proyecto y diagrama del ejercicio anterior, programa las clases Hotel y CasaRural.
     </p>
-    <img src="img.jpg">
+    <img src="https://github.com/perblac/prog_1daw_t5/blob/main/E6t5/img.jpg">
     <ul>
         <li>
           Un Hotel es un edificio que tiene una capacidad máxima de clientes. También tiene
