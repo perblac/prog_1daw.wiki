@@ -5,7 +5,7 @@
     <p>
       <ins><b>Ejercicio 9 </b></ins>: Programa la clase Programador.
     </p>
-    <img src="img.jpg" width="100%">
+    <img src="https://github.com/perblac/prog_1daw_t5/blob/main/E9t5/img.jpg" width="100%">
     <ul>
         <li>
           Un Programador es un empleado que conoce lenguajes de programación  y sabe escribir el programa “Hola mundo” en ellos. Para eso dispone de un Map&lt;String,String&gt; donde guarda la asociación entre cada lenguaje conocido y el código fuente de su programa Hola Mundo.
