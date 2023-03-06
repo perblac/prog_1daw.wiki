@@ -5,7 +5,7 @@
     <p>
       <ins><b>Ejercicio 14</b></ins> : Consulta el diagrama de clases <b>Contraseñas</b> y programa la clase GeneradorContraseñas, que es un objeto que genera contraseñas aleatorias y utiliza para ello la clase StringBuilder, de la librería estándar de Java.
     </p>
-    <img src="img.jpg" width="100%">
+    <img src="https://github.com/perblac/prog_1daw_t5/blob/main/E14t5/img.jpg" width="100%">
     <ul>
         <li>
             La propiedad “random” es el objeto que la clase usa internamente para generar números aleatorios que den lugar a las letras de las contraseñas.
