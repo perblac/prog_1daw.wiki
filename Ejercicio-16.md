@@ -3,7 +3,7 @@
   </head>
   <body>
     <p>
-      <ins><b>Ejercicio 16 </b></ins> :  Siguiendo el diagrama de los ejercicios anteriores, programa la clase GeneradorContraseñasArchivo, que es un tipo de generador de contraseñas que guarda todas las contraseñas que genera en un archivo.
+      <ins><b>Ejercicio 16 </b></ins>:  Siguiendo el diagrama de los ejercicios anteriores, programa la clase GeneradorContraseñasArchivo, que es un tipo de generador de contraseñas que guarda todas las contraseñas que genera en un archivo.
     </p>
     <img src="https://github.com/perblac/prog_1daw_t5/blob/main/E16t5/img.jpg" width="100%">
     <ul>
