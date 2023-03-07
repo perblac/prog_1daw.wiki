@@ -5,7 +5,7 @@
     <p>
       <ins><b>Ejercicio 17 </b></ins>:  Siguiendo el diagrama de los ejercicios anteriores, programa las clases GeneradorContraseñasInvertidas y GeneradorContraseñasRaras.
     </p>
-    <img src="img.jpg" width="100%">
+    <img src="https://github.com/perblac/prog_1daw_t5/blob/main/E17t5/img.jpg" width="100%">
     <ul>
         <li>
           GeneradorContraseñasInvertidas: es un tipo de generador de contraseñas únicas que genera una contraseña única y después le cambia todas las letras que estén en mayúsculas por minúsculas, y viceversa.
