@@ -5,7 +5,7 @@
     <p>
       <ins><b>Ejercicio 19 </b></ins>: Consulta el diagrama de clases <b>Paquetería</b> y programa la interfaz EmpresaPaquetería y las clases Paquete y Transportista.
     </p>
-    <img src="img.jpg" width="100%">
+    <img src="https://github.com/perblac/prog_1daw_t5/blob/main/E19t5/img.jpg" width="100%">
     <ul>
         <li>
             Paquete: Es una clase que representa un paquete que tiene un producto, una dirección de destino y un número que indica su prioridad.
