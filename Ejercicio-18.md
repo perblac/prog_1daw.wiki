@@ -1,3 +1,11 @@
+<html>
+  <head>
+  </head>
+  <body>
+    <p>
+      <ins><b>Ejercicio 18 </b></ins>:  ¿Sería posible hacer un generador de contraseñas únicas que además guardase en un archivo todas las que va generando?
+    </p>    
+  </body>
 <footer>
     <hr>
     <p align="right">
