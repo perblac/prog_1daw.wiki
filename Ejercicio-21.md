@@ -5,7 +5,7 @@
     <p>
       <ins><b>Ejercicio 21 </b></ins>: Siguiendo con el ejercicio anterior, programa la clase PaquetesPepe y EmpresaPremium.
     </p>
-    <img src="img.jpg" width="1038 px" style="max-width:100%;">
+    <img src="https://github.com/perblac/prog_1daw_t5/blob/main/E21t5/img.jpg" width="1038 px" style="max-width:100%;">
     <ul>
         <li>
             PaquetesPepe: Es una empresa de paquetería en la que solo hay un transportista (Pepe), que tiene la costumbre de ordenar los paquetes por prioridad antes de enviarlos, y tarda 30 minutos en enviar cada paquete.
