@@ -5,7 +5,7 @@
     <p>
       <ins><b>Ejercicio 20 </b></ins>: Siguiendo con el ejercicio anterior, programa la clase TransportistaOrdenado.
     </p>
-    <img src="img.jpg" width="1038 px" style="max-width:100%;">
+    <img src="https://github.com/perblac/prog_1daw_t5/blob/main/E20t5/img.jpg" width="1038 px" style="max-width:100%;">
     <ul>
         <li>
             EmpresaPaquetería: Es una interfaz que define los requisitos que tiene que tener una clase para ser considerada una empresa de paquetería.
