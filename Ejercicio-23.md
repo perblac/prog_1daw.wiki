@@ -5,7 +5,7 @@
     <p>
       <ins><b>Ejercicio 23 </b></ins>: Consulta el diagrama de clases <b>Animales</b> y programa en un paquete llamado <b>daw.zoo</b> las clases Animal, Tigre y León.
     </p>
-    <img src="img.jpg" width="1038 px" style="max-width:100%;">
+    <img src="https://github.com/perblac/prog_1daw_t5/blob/main/E23t5/img.jpg" width="1038 px" style="max-width:100%;">
     <ul>
         <li>
             Animal: Es un animal que tiene un nombre, un peso y puede estar o no encerrado en un contenedor de animales.
