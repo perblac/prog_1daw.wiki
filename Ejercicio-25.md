@@ -5,7 +5,7 @@
     <p>
       <ins><b>Ejercicio 25 </b></ins>: Programa en el mismo paquete <b>daw.zoo</b> las clases Jaula y TransporteAnimales.
     </p>
-    <img src="img.jpg" width="1038 px" style="max-width:100%;">
+    <img src="https://github.com/perblac/prog_1daw_t5/blob/main/E25t5/img.jpg" width="1038 px" style="max-width:100%;">
     <ul>
         <li>
             Jaula: Clase que representa una jaula que admite una capacidadMáxima de animales, pero sin que se supere un pesoMáximo.
