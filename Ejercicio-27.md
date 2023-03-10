@@ -5,7 +5,7 @@
     <p>
       <ins><b>Ejercicio 27 </b></ins>: Programa la interfaz Apoyable y la clase Círculo.
     </p>
-    <img src="img.jpg" width="1038 px" style="max-width:100%;">
+    <img src="[img.jpg](https://github.com/perblac/prog_1daw_t5/blob/main/E27t5/img.jpg)" width="1038 px" style="max-width:100%;">
     <ul>
         <li>
             Apoyable: Es una figura geométrica que tiene una base y una altura.
