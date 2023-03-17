@@ -3,7 +3,7 @@
   </head>
   <body>
     <p>
-      <ins><b>Ejercicio 30 </b></ins>: Realiza un programa que utilice las clases del diagrama Figuras geométricas para hacer un programa que cree un List&gt;FiguraGeometrica&lt; y a continuación muestre al usuario este menú:
+      <ins><b>Ejercicio 30 </b></ins>: Realiza un programa que utilice las clases del diagrama Figuras geométricas para hacer un programa que cree un List&lt;FiguraGeometrica&gt; y a continuación muestre al usuario este menú:
     </p>
     <ol>
         <li>
