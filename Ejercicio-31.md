@@ -5,7 +5,7 @@
     <p>
       <ins><b>Ejercicio 31 </b></ins>: Crea un paquete llamado <b>efectos.clases</b> y programa en él el diagrama de clases <b>Efectos especiales.</b>
     </p>
-    <img src="img.jpg" width="1038 px" style="max-width:100%;">
+    <img src="https://github.com/perblac/prog_1daw_t5/blob/main/E31t5/img.jpg" width="1038 px" style="max-width:100%;">
     <ul>
         <li>
             EfectoEspecial: Clase que representa un efecto especial que puede aplicarse sobre una frase. En realidad el efecto lo que hace es transformar la frase en otra.
